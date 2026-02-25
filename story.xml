@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="story.xsl"?>
+<!DOCTYPE stories SYSTEM "story.dtd">
+
+<stories>
+
+    <story>
+        <title>Harry Potter and the Philosopher's Stone</title>
+        <author>J. K. Rowling</author>
+        <isbn>9780747532699</isbn>
+        <publisher>Bloomsbury Publishing</publisher>
+        <edition>1</edition>
+        <price>500.00</price>
+    </story>
+
+    <story>
+        <title>Harry Potter and the Chamber of Secrets</title>
+        <author>J. K. Rowling</author>
+        <isbn>9780747538493</isbn>
+        <publisher>Bloomsbury Publishing</publisher>
+        <edition>1</edition>
+        <price>600.00</price>
+    </story>
+
+    <story>
+        <title>Harry Potter and the Prisoner of Azkaban</title>
+        <author>J. K. Rowling</author>
+        <isbn>9780747542155</isbn>
+        <publisher>Bloomsbury Publishing</publisher>
+        <edition>1</edition>
+        <price>700.00</price>
+    </story>
+
+    <story>
+        <title>Harry Potter and the Goblet of Fire</title>
+        <author>J. K. Rowling</author>
+        <isbn>9780747546245</isbn>
+        <publisher>Bloomsbury Publishing</publisher>
+        <edition>1</edition>
+        <price>800.00</price>
+    </story>
+
+    <story>
+        <title>Harry Potter and the Order of the Phoenix</title>
+        <author>J. K. Rowling</author>
+        <isbn>9780747551003</isbn>
+        <publisher>Bloomsbury Publishing</publisher>
+        <edition>1</edition>
+        <price>900.00</price>
+    </story>
+
+    <story>
+        <title>Harry Potter and the Half-Blood Prince</title>
+        <author>J. K. Rowling</author>
+        <isbn>9780747581086</isbn>
+        <publisher>Bloomsbury Publishing</publisher>
+        <edition>1</edition>
+        <price>1000.00</price>
+    </story>
+
+    <story>
+        <title>Harry Potter and the Deathly Hallows</title>
+        <author>J. K. Rowling</author>
+        <isbn>9780747591054</isbn>
+        <publisher>Bloomsbury Publishing</publisher>
+        <edition>1</edition>
+        <price>1100.00</price>
+    </story>
+
+</stories>
